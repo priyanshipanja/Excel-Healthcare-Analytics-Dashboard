@@ -1,0 +1,31 @@
+{
+  "raw_rows": 55500,
+  "cleaned_rows": 54966,
+  "duplicates_removed": 534,
+  "avg_billing_usd": 25546.24,
+  "total_billing_millions": 1404.17,
+  "avg_age": 51.54,
+  "avg_stay_days": 15.5,
+  "blood_groups": [
+    "A+",
+    "A-",
+    "AB+",
+    "AB-",
+    "B+",
+    "B-",
+    "O+",
+    "O-"
+  ],
+  "departments": [
+    "Cardiology",
+    "Endocrinology",
+    "General Medicine",
+    "Oncology",
+    "Orthopedics",
+    "Pulmonology"
+  ],
+  "genders": [
+    "Female",
+    "Male"
+  ]
+}
